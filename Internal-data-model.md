@@ -6,6 +6,10 @@ That documents describes the internal data model. It handles SPARQL information 
 
 Short but informative description of a certain RDF resource.
 
+### __cv_elements
+
+Contains all elements which are related to the parent entry. For instance, it contains all dimension elements of a certain dimension.
+
 ### __cv_hashedUri
 
 Hashed form of __cv_uri. That enables use cases where you can't use special chars of the URI, such as `:` or `/`.
