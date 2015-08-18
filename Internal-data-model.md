@@ -20,6 +20,10 @@ URI of the RDF element.
 
 ## Optional keys
 
+### __cv_componentSpecification
+
+That property is related to components, such as dimension property. It contains the URI of the according component specification.
+
 ### __cv_elements
 
 Contains all elements which are related to the parent entry. For instance, it contains all dimension elements of a certain dimension.
