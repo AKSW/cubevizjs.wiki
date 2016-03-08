@@ -2,4 +2,6 @@
 
 ## UI
 
-* UI-1: Which visual components are necessary for a comprehensive user interface?
+### UI-1
+
+- Which visual components are necessary for a comprehensive user interface?
