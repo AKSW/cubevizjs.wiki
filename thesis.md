@@ -12,7 +12,7 @@
 ### IS-1
 
 * How to check enterprise business rules? Arrow-Code vs. Specification Pattern
-  * Decided for Specification Pattern: 
+  * Decided for Specification Pattern, because of the following advantages:
     * Rules are functions (JS Code)
     * Rules are decoupled
     * Rules are abstract
